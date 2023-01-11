@@ -1,21 +1,21 @@
-## 开始
+## Home
 
-* [开始使用cdp-web-vue](https://github.com/kushu001/cdp-web-vue/wiki/Home)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [Home](https://github.com/kushu001/cdp-web-vue/wiki/Home)
 
-## Migration Guide
+## 快速启动
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [启动cdp-web-vue](https://github.com/kushu001/cdp-web-vue/wiki/1.%E5%BF%AB%E9%80%9F%E5%90%AF%E5%8A%A8)
 
-## Communication
+## 如何新建页面
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [新建页面](https://github.com/kushu001/cdp-web-vue/wiki/2.%E5%A6%82%E4%BD%95%E6%96%B0%E5%BB%BA%E4%B8%80%E4%B8%AA%E9%A1%B5%E9%9D%A2)
+
+## 自研组件
+
+* [表格组件（cdp-table）](https://github.com/kushu001/cdp-web-vue/wiki/3.%E8%A1%A8%E6%A0%BC%E7%BB%84%E4%BB%B6%EF%BC%88cdp-table%EF%BC%89)
+* [表格选择组件（cdp-select-table）](https://github.com/kushu001/cdp-web-vue/wiki/4.%E8%A1%A8%E6%A0%BC%E9%80%89%E6%8B%A9%E7%BB%84%E4%BB%B6%EF%BC%88cdp-select-table%EF%BC%89)
+* [图标选择组件（cdp-select-icon）](https://github.com/kushu001/cdp-web-vue/wiki/5.%E5%9B%BE%E6%A0%87%E9%80%89%E6%8B%A9%E7%BB%84%E4%BB%B6%EF%BC%88cdp-select-icon%EF%BC%89)
+* [查询树组件（cdp-search-tree）](https://github.com/kushu001/cdp-web-vue/wiki/6.%E6%9F%A5%E8%AF%A2%E6%A0%91%E7%BB%84%E4%BB%B6%EF%BC%88cdp-search-tree%EF%BC%89)
 
 ## Information
 
