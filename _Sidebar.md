@@ -1,6 +1,6 @@
 ## Home
 
-* [Home](https://github.com/kushu001/cdp-web-vue/wiki/Home)
+* [CDP开发教程](https://github.com/kushu001/cdp-web-vue/wiki)
 
 ## 快速启动
 
